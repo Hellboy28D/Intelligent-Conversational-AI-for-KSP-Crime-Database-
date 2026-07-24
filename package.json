@@ -1,0 +1,27 @@
+{
+  "name": "crime-intelligence-nexus",
+  "version": "1.0.0",
+  "description": "Karnataka State Police - Crime Intelligence Nexus (CIN) Backend Platform",
+  "main": "services/api-gateway/index.js",
+  "scripts": {
+    "start:gateway": "node services/api-gateway/index.js",
+    "start:graph": "node services/graph-service/index.js",
+    "start:case": "node services/case-service/index.js",
+    "seed": "python3 scripts/seed_data.py",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "neo4j-driver": "^5.14.0",
+    "pg": "^8.11.3",
+    "redis": "^4.6.10",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.1",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
